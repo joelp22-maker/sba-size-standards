@@ -1,0 +1,41 @@
+{
+  "name": "sba-size-standards",
+  "version": "0.1.0",
+  "description": "The US Small Business Administration's size standard for all 979 NAICS industries from 13 CFR 121.201: the receipts, employee or asset limit at or below which a business counts as small, with the regulation's own address",
+  "main": "index.js",
+  "bin": {
+    "sba-size-standards": "cli.js"
+  },
+  "files": [
+    "index.js",
+    "cli.js",
+    "data.json",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "sba",
+    "small-business",
+    "size-standards",
+    "naics",
+    "government-contracting",
+    "federal-contracting",
+    "set-aside",
+    "13-cfr-121",
+    "procurement",
+    "compliance"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/joelp22-maker/sba-size-standards.git"
+  },
+  "homepage": "https://referencesource.org",
+  "license": "CC0-1.0",
+  "engines": {
+    "node": ">=14"
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "sba-size-standards",
+  "description": "The US Small Business Administration's size standard for every NAICS industry, read out of 13 CFR 121.201: 992 rows over 979 codes, 505 measured by average annual receipts in millions of dollars, 483 by number of employees and four by assets. isSmall(naics, {receiptsMillions}|{employees}|{assetsMillions}) answers whether a business of that size is small and returns small: null naming the figure it needs rather than comparing the wrong measure; standard(naics) is the industry's own row; lookup(naics) adds the separate standards SBA sets for named exceptions inside nine industries; byTitle, codes, all and sources, which prints the eCFR address and the day the table was read."
+}
